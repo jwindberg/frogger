@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Frogger
+Comment=Frogger (1981 Konami Arcade) recreated in Rust
+Exec=frogger
+Icon=frogger
+Categories=Game;ArcadeGame;
+Terminal=false
