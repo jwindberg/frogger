@@ -129,7 +129,7 @@ jobs:
           gh release create "${TAG}" dist/* \
             --repo "${GITHUB_REPOSITORY}" \
             --title "Frogger ${TAG}" \
-            --notes "Cross-platform native Rust recreation of Frogger (1981 Konami Arcade) with authentic 224x256 vertical CRT renderer, 5-lane highway & river, diving turtles, crocodiles, patrolling snake, Lady Frog, bonus flies, 1P/2P alternating play, gamepad support, and AY-3-8910 chiptune audio.
+            --notes "Cross-platform native Rust recreation of Frogger (1981 Konami Arcade) with authentic 224x256 vertical CRT renderer decoding the verbatim 4KB Konami Graphics ROM, 5-lane highway & river, diving turtles, snapping alligator, patrolling snake, Lady Frog, bonus flies, 1P/2P alternating play, gamepad support, and original Frogger audio samples.
 
           ### Downloads
           - **Linux (x86_64):** \`frogger-${TAG}-linux-x86_64.tar.gz\`
